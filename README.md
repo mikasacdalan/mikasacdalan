@@ -1,6 +1,6 @@
 ### Hi there 👋
 ---
-+ 🌿 I'm Mika Sacdalan, a design engineer building iOS apps in Swift and SwiftUI.
++ 🌿 I'm Mika, an indie developer + design engineer building iOS apps in Swift and SwiftUI.
 
 + 🔭 Working on:
   + ✈️ **[Wanderworth](https://www.wanderworth.app)**: a travel budget app. Log spending in any currency and see what's left for today.
@@ -8,4 +8,4 @@
 
 + 🛠️ Swift · SwiftUI · SwiftData · CloudKit · WidgetKit
 
-+ 💭 [mikasacdalan.com](https://mikasacdalan.com)
++ 💭 Say hi [mikasacdalan.com](https://mikasacdalan.com)

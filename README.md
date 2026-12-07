@@ -1,6 +1,6 @@
 ### Hi there 👋
 ---
-+ 🌿 I'm Mika Sacdalan, an indie iOS developer.
++ 🌿 I'm Mika Sacdalan, a design engineer.
 
 + 📱 I build calm, well-crafted apps for iPhone and iPad in **Swift** and **SwiftUI**, with SwiftData and CloudKit for storage and sync, and WidgetKit for the home screen.
 
@@ -12,4 +12,4 @@
 
 + 🛠️ Tools I use: Swift · SwiftUI · SwiftData · CloudKit · WidgetKit · Xcode · Python for art tooling · Vercel for web
 
-+ 💭 Say hi: [wanderworth.app](https://www.wanderworth.app)
++ 💭 Say hi: [mikasacdalan.com](https://mikasacdalan.com)

@@ -1,15 +1,11 @@
 ### Hi there 👋
 ---
-+ 🌿 I'm Mika Sacdalan, a design engineer.
++ 🌿 I'm Mika Sacdalan, a design engineer building iOS apps in Swift and SwiftUI.
 
-+ 📱 I build calm, well-crafted apps for iPhone and iPad in **Swift** and **SwiftUI**, with SwiftData and CloudKit for storage and sync, and WidgetKit for the home screen.
++ 🔭 Working on:
+  + ✈️ **[Wanderworth](https://www.wanderworth.app)**: a travel budget app. Log spending in any currency and see what's left for today.
+  + 🔍 **[Peekle](https://mikasacdalan.github.io/peekle-privacy/)**: an I spot game for iPhone and iPad.
 
-+ 🎨 I care about the small things: clear words, gentle motion, accessible design and apps that respect your privacy.
++ 🛠️ Swift · SwiftUI · SwiftData · CloudKit · WidgetKit
 
-+ 🔭 What I'm working on:
-  + ✈️ **[Wanderworth](https://www.wanderworth.app)**: the travel budget that keeps up with you. Log a spend in seconds, in any currency, and see what's left for today. Comes with a travel journal and a home screen widget.
-  + 🔍 **[Peekle](https://mikasacdalan.github.io/peekle-privacy/)**: a cozy I spot game for iPhone and iPad. Every level is a hand-made paper cutout room to search, one clue at a time.
-
-+ 🛠️ Tools I use: Swift · SwiftUI · SwiftData · CloudKit · WidgetKit · Xcode · Python for art tooling · Vercel for web
-
-+ 💭 Say hi: [mikasacdalan.com](https://mikasacdalan.com)
++ 💭 [mikasacdalan.com](https://mikasacdalan.com)
